@@ -144,4 +144,7 @@ git push
 
 
 ## Project Documentation
+
+## Contributions
+Contributions and suggestions are welcome.
    
